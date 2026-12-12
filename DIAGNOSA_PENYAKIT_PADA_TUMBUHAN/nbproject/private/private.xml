@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/model/Gejala.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/model/Penyakit.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/model/Aturan.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/pakar/MesinInferensi.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/pakar/PengujianDiagnosa.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/gui/FormDiagnosa.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/gui/HasilDiagnosa.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/database/Koneksi.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/database/TanamanDAO.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/gui/TesPenyakitDAO.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/gui/TesAturanDAO.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/model/Tanaman.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/gui/FormKelolaPenyakit.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/resources/background_tumbuhan.png</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/resources/header_tumbuhan.png</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/resources/background_kelola.png</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/resources/hapus.png</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/resources/restart.png</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/gui/FormKelolaTanaman.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/pakar/HasilEvaluasi.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/database/BaseDAO.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/database/GejalaDAO.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/database/PenyakitDAO.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/database/AturanDAO.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/gui/MenuUtama.java</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/resources/G002.jpg</file>
+            <file>file:/D:/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/DIAGNOSA_PENYAKIT_PADA_TUMBUHAN/src/resources/G003.jpg</file>
+        </group>
+    </open-files>
+</project-private>
